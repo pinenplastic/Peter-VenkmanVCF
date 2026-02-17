@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Peter Venkman
+N:Venkman;Peter;;;
+ORG:Ghostbusters INC
+TITLE:Ghost Removal Expert
+TEL;TYPE=CELL:12162452368
+EMAIL:Venkman@Ghosts.com
+URL:https://www.ghostbusters.com
+ADR:;;New York;NY;;USA
+NOTE:Ghost Removal • Paranormal • Gatekeeper
+END:VCARD
